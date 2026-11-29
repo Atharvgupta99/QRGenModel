@@ -6,6 +6,8 @@ Generation and QR decoding run locally; the first model load downloads model
 weights from Hugging Face. A successful software decode is not a promise that
 every camera can scan the image.
 
+LIVE LINK : https://qrazy.onrender.com/
+
 ## Examples
 
 An artistic QR example based on the crocodile design, followed by the contact
