@@ -1,0 +1,7 @@
+# CPU-only dependencies needed by QR creation, decoding, and unit tests.
+Pillow==13.0.0
+numpy==2.4.6
+qrcode==8.2
+opencv-python-headless==4.10.0.84
+zxing-cpp==3.1.1
+pytest==8.3.5

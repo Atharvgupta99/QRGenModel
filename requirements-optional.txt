@@ -1,0 +1,5 @@
+# Optional prompt weighting. Compel 2.5.1 requires transformers>=5, which
+# conflicts with the project's tested transformers==4.46.3 pin.
+# artistic_generate.py catches missing/incompatible Compel and falls back to
+# the ordinary unweighted subject prompt.
+compel==2.5.1
