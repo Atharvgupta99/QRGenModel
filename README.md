@@ -13,7 +13,7 @@ sheet comparing generated sweep candidates at different seeds and ControlNet
 scales. The images are optimized copies and each is under 500 KB.
 
 <p align="center">
-  <img src="assets/example-qr-monster.png" alt="Colorful hand-painted crocodile QR illustration" width="540">
+  <img src="assets/example-qr-monster.png.png" alt="Colorful hand-painted crocodile QR illustration" width="540">
 </p>
 
 <p align="center">
