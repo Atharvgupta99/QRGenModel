@@ -17,7 +17,7 @@ scales. The images are optimized copies and each is under 500 KB.
 </p>
 
 <p align="center">
-  <img src="assets/sweep-contact-sheet.jpg" alt="Contact sheet of crocodile QR sweep results across seeds and scales" width="900">
+  <img src="qr915.jpeg" alt="Contact sheet of crocodile QR sweep results across seeds and scales" width="900">
 </p>
 
 ## Requirements
